@@ -136,7 +136,7 @@ img { display: block; max-width: 100%; height: auto; }
 .view--hero[data-mode="singing"] .nav-singing { visibility: visible; pointer-events: none; }
 
 /* 고정된 로고: 고른 주제 옆 */
-.pin { position: absolute; display: none; width: calc(80.4 * var(--p)); left: calc(var(--px) * var(--p)); top: calc(var(--py) * var(--p)); }
+.pin { position: absolute; display: none; width: calc(40.2 * var(--p)); /* 커서 로고와 같은 크기(원래의 절반), 윗선은 그대로 */ left: calc(var(--px) * var(--p)); top: calc(var(--py) * var(--p)); }
 .view--hero:not([data-mode="home"]) .pin { display: block; }
 [data-mode="design"]    { --px: 645;  --py: 137; }
 [data-mode="education"] { --px: 905;  --py: 137; }

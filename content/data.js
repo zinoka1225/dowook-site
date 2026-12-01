@@ -1,7 +1,7 @@
 /* 사이트에 들어가는 모든 글과 작업 목록. 이 파일이 원본이다.
    웹의 편집 모드에서 저장하면 이 파일이 바뀐다. */
 window.SITE = {
- "updated": "2026-11-13",
+ "updated": "2026-12-01",
  "intro": {
   "design": "하고 싶은 말을 꾸밈없이 하고 싶다.",
   "education": "교육에 관심을 갖고 있다. 수요일마다 아이들을 만나고 있다.",
@@ -9,6 +9,75 @@ window.SITE = {
   "anxiety": "모든 감정의 원형은 생존을 위해 위험을 감지하는 공포와 경계 반응이라고 한다. \n불안 역시 위협으로부터 나를 지키기 위해 발달한 가장 원초적인 생존 기제인 것이다."
  },
  "design": [
+ {
+  "title": "지극히개인적인인간",
+  "period": "2026.11",
+  "intro": "",
+  "cover": "jigeukhi.jpg",
+  "links": [
+   {
+    "label": "웹",
+    "url": "https://zinoka1225.github.io/personalperson/"
+   }
+  ],
+  "desc": "[이 작업]은 개인적인 측면과 보편적인 측면을 다룬다.\n사용자는 개별적인 인간으로서 본 작업과 상호작용한다.\n사용자는 인터랙션의 방식과 순서에 따라 지극히 개인적인 결과물을 창조해낸다.\n그러한 경험 자체가 하나의 놀이이며 탐구이자 모험이다.",
+  "blocks": [
+   {
+    "type": "image",
+    "src": "jigeukhi/shot-1.jpg",
+    "cap": ""
+   },
+   {
+    "type": "image",
+    "src": "jigeukhi/shot-2.jpg",
+    "cap": ""
+   },
+   {
+    "type": "image",
+    "src": "jigeukhi/shot-3.jpg",
+    "cap": ""
+   },
+   {
+    "type": "image",
+    "src": "jigeukhi/shot-4.jpg",
+    "cap": ""
+   },
+   {
+    "type": "image",
+    "src": "jigeukhi/shot-5.jpg",
+    "cap": ""
+   },
+   {
+    "type": "image",
+    "src": "jigeukhi/shot-6.jpg",
+    "cap": ""
+   },
+   {
+    "type": "image",
+    "src": "jigeukhi/shot-7.jpg",
+    "cap": ""
+   }
+  ],
+  "credits": [
+   {
+    "role": "",
+    "name": ""
+   },
+   {
+    "role": "",
+    "name": ""
+   },
+   {
+    "role": "",
+    "name": ""
+   }
+  ],
+  "ko": "지극히개인적인인간\n나는 당신을 나의 놀이에 초대하고 싶다.",
+  "koDetail": "지극히개인적인인간",
+  "enDetail": "Personal person",
+  "en": "Personal person\nI want to invite you into my play.",
+  "descEn": "[This work] deals with the personal and the universal.\nEach user interacts with the work as an individual human being.\nDepending on how and in what order they interact, users create an extremely personal result.\nThat experience is itself a play, an exploration and an adventure."
+ },
   {
    "title": "Form maces content",
    "period": "2026.10",
