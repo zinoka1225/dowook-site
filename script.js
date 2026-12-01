@@ -13,6 +13,7 @@ const SECRET_GAP = 600;    // 연속 클릭으로 인정하는 간격(ms)
 const LONG_PRESS = 450;    // 휴대폰: 꾹 누르는 시간(ms)
 const LIFT = 56;           // 휴대폰: 손가락에서 로고 중심까지 위로 띄우는 거리(px)
 const LOGO_W = 80.4;       // 로고 폭(대지 단위)
+const CURSOR_W = LOGO_W / 2; // 커서로 쓰는 로고 폭: 원래의 절반
 
 const SITE = window.SITE;
 const $ = (sel) => document.querySelector(sel);
@@ -99,7 +100,7 @@ function unit() {   // 대지 1단위가 화면에서 몇 px인지
   const b = document.querySelector('.view:not([hidden]) .board') || document.querySelector('.board');
   return b.getBoundingClientRect().width / artW();
 }
-function sizeCursor() { cursor.style.setProperty('--cw', `${LOGO_W * unit()}px`); }
+function sizeCursor() { cursor.style.setProperty('--cw', `${CURSOR_W * unit()}px`); }
 
 /* =========================================================
    첫 화면 · 디자인 · 교육 · 노래
