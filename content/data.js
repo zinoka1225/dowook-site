@@ -1,7 +1,7 @@
 /* 사이트에 들어가는 모든 글과 작업 목록. 이 파일이 원본이다.
    웹의 편집 모드에서 저장하면 이 파일이 바뀐다. */
 window.SITE = {
- "updated": "2026-12-01",
+ "updated": "2026-12-08",
  "intro": {
   "design": "하고 싶은 말을 꾸밈없이 하고 싶다.",
   "education": "교육에 관심을 갖고 있다. 수요일마다 아이들을 만나고 있다.",
@@ -1153,6 +1153,15 @@ window.SITE = {
   }
  ],
  "songs": [
+  {
+   "file": "plain-jane.mp3",
+   "title": "Plain Jane",
+   "artist": "검정치마",
+   "recorded": "2026.12.08",
+   "ko": "플레인제인",
+   "en": "Plain Jane",
+   "artistEn": "The Black Skirt"
+  },
   {
    "file": "goodspeed.mp3",
    "title": "Goodspeed!",
