@@ -1,7 +1,7 @@
 /* 사이트에 들어가는 모든 글과 작업 목록. 이 파일이 원본이다.
    웹의 편집 모드에서 저장하면 이 파일이 바뀐다. */
 window.SITE = {
- "updated": "2026-12-08",
+ "updated": "2026-12-26",
  "intro": {
   "design": "하고 싶은 말을 꾸밈없이 하고 싶다.",
   "education": "교육에 관심을 갖고 있다. 수요일마다 아이들을 만나고 있다.",
@@ -9,6 +9,132 @@ window.SITE = {
   "anxiety": "모든 감정의 원형은 생존을 위해 위험을 감지하는 공포와 경계 반응이라고 한다. \n불안 역시 위협으로부터 나를 지키기 위해 발달한 가장 원초적인 생존 기제인 것이다."
  },
  "design": [
+ {
+  "title": "2027 연하장",
+  "period": "2026.12",
+  "intro": "",
+  "cover": "card/front.jpg",
+  "links": [],
+  "desc": "2027년을 맞아 연하장과 책갈피를 디자인했다.\n양이 만들어지는 과정을 장난스럽게 표현했다.\n책갈피 뒷면에는 무탈한 한 해를 보내기를 바라는 문장 7개 중 하나가 적혀 있다.",
+  "blocks": [
+   {
+    "type": "loop",
+    "src": "card/mockup.mp4",
+    "cap": ""
+   },
+   {
+    "type": "image",
+    "src": "card/front.jpg",
+    "cap": ""
+   },
+   {
+    "type": "image",
+    "src": "card/back.jpg",
+    "cap": ""
+   },
+   {
+    "type": "image",
+    "src": "card/bookmark.jpg",
+    "cap": ""
+   }
+  ],
+  "credits": [
+   {
+    "role": "",
+    "name": ""
+   },
+   {
+    "role": "",
+    "name": ""
+   },
+   {
+    "role": "",
+    "name": ""
+   }
+  ],
+  "ko": "2027 연하장\n양이 만들어지는 과정",
+  "en": "2027 New Year's Card\nThe process of making sheep",
+  "koDetail": "2027 연하장",
+  "enDetail": "2027 New Year's Card",
+  "descEn": "I designed a New Year's card and a bookmark to welcome 2027.\nIt playfully shows the process of making a sheep.\nThe back of each bookmark carries one of seven sentences wishing for a year without trouble."
+ },
+ {
+  "title": "웹 퍼블리싱",
+  "period": "2026.09–12",
+  "intro": "",
+  "cover": "webpub/spaceme.jpg",
+  "links": [],
+  "desc": "2026년 2학기 웹 퍼블리싱 수업에서 만든 웹 8개를 모았다.\n이미지를 누르면 각각의 웹으로 이동한다.",
+  "blocks": [
+   {
+    "type": "web",
+    "src": "webpub/overlap.jpg",
+    "url": "https://zinoka1225.github.io/overlap/",
+    "cap": "중첩\n사진이 겹치는 부분"
+   },
+   {
+    "type": "web",
+    "src": "webpub/wordsoften.jpg",
+    "url": "https://zinoka1225.github.io/wordsoften/",
+    "cap": "드물게 쓰는 말\n현재가 아주 먼 과거가 되었을 때"
+   },
+   {
+    "type": "web",
+    "src": "webpub/wordswillbe.jpg",
+    "url": "https://zinoka1225.github.io/wordswillbe/",
+    "cap": "자주 쓸 말\n습관이 잘 드러나기 마련인 일기로부터"
+   },
+   {
+    "type": "web",
+    "src": "webpub/wordswere.jpg",
+    "url": "https://zinoka1225.github.io/wordswere/",
+    "cap": "자주 쓴 말\n습관이 잘 드러나기 마련인 일기로부터"
+   },
+   {
+    "type": "web",
+    "src": "webpub/wordsare.jpg",
+    "url": "https://zinoka1225.github.io/wordsare/",
+    "cap": "자주 쓰는 말\n습관이 잘 드러나기 마련인 일기로부터"
+   },
+   {
+    "type": "web",
+    "src": "webpub/spaceme.jpg",
+    "url": "https://zinoka1225.github.io/spaceme/",
+    "cap": "침대, 책상, 책장 등\n내가 주로 머무는 공간"
+   },
+   {
+    "type": "web",
+    "src": "webpub/highschoolme.jpg",
+    "url": "https://zinoka1225.github.io/highschoolme/",
+    "cap": "고등학교\n고등학생 때의 나를 소개"
+   },
+   {
+    "type": "web",
+    "src": "webpub/numberme.jpg",
+    "url": "https://zinoka1225.github.io/numberme/",
+    "cap": "인물 번호\n나에 관한 수를 포함"
+   }
+  ],
+  "credits": [
+   {
+    "role": "",
+    "name": ""
+   },
+   {
+    "role": "",
+    "name": ""
+   },
+   {
+    "role": "",
+    "name": ""
+   }
+  ],
+  "ko": "웹 퍼블리싱\n수업에서 만든 웹 모음",
+  "en": "Web Publishing\nWebsites made in class",
+  "koDetail": "웹 퍼블리싱",
+  "enDetail": "Web Publishing",
+  "descEn": "A collection of eight websites I made in my web publishing class in the fall semester of 2026.\nClick an image to visit each website."
+ },
  {
   "title": "지극히개인적인인간",
   "period": "2026.11",
@@ -697,6 +823,111 @@ window.SITE = {
   }
  ],
  "education": [
+ {
+  "date": "2026.12.09",
+  "title": "사각형으로 그린 그림",
+  "subtitle": "픽셀 키링 만들기로 배우는 아날로그와 디지털",
+  "role": "담당",
+  "summary": "이어진 것(연속)과 나누어진 것(이산)의 차이로 아날로그와 디지털을 배우고 픽셀 키링을 만드는 수업.",
+  "work": "수업 설계 · 슬라이드 제작",
+  "images": [
+   {
+    "src": "pixel-01.jpg",
+    "alt": "수업 자료 1 / 22"
+   },
+   {
+    "src": "pixel-02.jpg",
+    "alt": "수업 자료 2 / 22"
+   },
+   {
+    "src": "pixel-03.jpg",
+    "alt": "수업 자료 3 / 22"
+   },
+   {
+    "src": "pixel-04.jpg",
+    "alt": "수업 자료 4 / 22"
+   },
+   {
+    "src": "pixel-05.jpg",
+    "alt": "수업 자료 5 / 22"
+   },
+   {
+    "src": "pixel-06.jpg",
+    "alt": "수업 자료 6 / 22"
+   },
+   {
+    "src": "pixel-07.jpg",
+    "alt": "수업 자료 7 / 22"
+   },
+   {
+    "src": "pixel-08.jpg",
+    "alt": "수업 자료 8 / 22"
+   },
+   {
+    "src": "pixel-09.jpg",
+    "alt": "수업 자료 9 / 22"
+   },
+   {
+    "src": "pixel-10.jpg",
+    "alt": "수업 자료 10 / 22"
+   },
+   {
+    "src": "pixel-11.jpg",
+    "alt": "수업 자료 11 / 22"
+   },
+   {
+    "src": "pixel-12.jpg",
+    "alt": "수업 자료 12 / 22"
+   },
+   {
+    "src": "pixel-13.jpg",
+    "alt": "수업 자료 13 / 22"
+   },
+   {
+    "src": "pixel-14.jpg",
+    "alt": "수업 자료 14 / 22"
+   },
+   {
+    "src": "pixel-15.jpg",
+    "alt": "수업 자료 15 / 22"
+   },
+   {
+    "src": "pixel-16.jpg",
+    "alt": "수업 자료 16 / 22"
+   },
+   {
+    "src": "pixel-17.jpg",
+    "alt": "수업 자료 17 / 22"
+   },
+   {
+    "src": "pixel-18.jpg",
+    "alt": "수업 자료 18 / 22"
+   },
+   {
+    "src": "pixel-19.jpg",
+    "alt": "수업 자료 19 / 22"
+   },
+   {
+    "src": "pixel-20.jpg",
+    "alt": "수업 자료 20 / 22"
+   },
+   {
+    "src": "pixel-21.jpg",
+    "alt": "수업 자료 21 / 22"
+   },
+   {
+    "src": "pixel-22.jpg",
+    "alt": "수업 자료 22 / 22"
+   }
+  ],
+  "plan": [],
+  "result": [],
+  "next": [],
+  "ko": "사각형으로 그린 그림\n픽셀 키링 만들기",
+  "en": "Pictures Drawn with Squares",
+  "introKo": "끊김 없이 이어진 연속과 칸으로 나누어진 이산의 차이를 통해 아날로그와 디지털의 개념을 익힐 수 있도록 구성했다.\n그림을 칸으로 나누고 색을 숫자로 바꾸는 과정을 살펴본 뒤, 보석 한 알을 픽셀 한 칸으로 삼아 키링 만들기로 이어지도록 했다.",
+  "introEn": "It is structured so that children learn the concepts of analog and digital through the difference between the continuous, which flows without a break, and the discrete, which is divided into cells.\nAfter seeing how a picture is divided into cells and its colors turned into numbers, they move on to making a keyring in which each gem is one pixel."
+ },
   {
    "date": "2026.11.11",
    "title": "마음에 이름을 붙여줘",

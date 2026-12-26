@@ -229,6 +229,8 @@ img { display: block; max-width: 100%; height: auto; }
 }
 .media figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: .6em; max-width: 100%; }
 .media .blk > img, .media .blk > video { display: block; width: auto; height: auto; max-width: 100%; max-height: var(--mh); background: #e4e4e4; }
+.media .blk-web img { display: block; width: auto; height: auto; max-width: 100%; max-height: calc(var(--mh) - 80 * var(--p)); }
+.media .blk-web figcaption { text-align: center; }
 .media .blk-film { width: min(100%, calc(var(--mh) * 16 / 9)); }
 .media .blk-film > video { width: 100%; background: #000; }
 .media figcaption { font-family: var(--ko); font-size: calc(22 * var(--p)); line-height: 1.5; color: var(--muted); }

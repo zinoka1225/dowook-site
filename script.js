@@ -306,6 +306,7 @@ function renderAbout() {
    ========================================================= */
 /* 디자인 블록 종류 (content/data.js 의 작업 "blocks"에 위에서부터 차례로):
    image  { src }                         이미지 한 장
+   web    { src, url }                    웹 화면 이미지. 누르면 그 웹(url)이 새 창으로 열림
    loop   { src }                         소리 없이 반복되는 짧은 영상
    film   { src, poster }                 소리 있는 영상(누르면 재생)
    frames { frames: [{ src, ms }] }       이미지 여러 장이 정해진 간격으로 넘어가며 반복
@@ -336,6 +337,8 @@ function blockHTML(bl, w, path, k) {
       return `<figure class="blk blk-flipgrid${wide}" data-blk="flipgrid" data-k="${k}"><div class="flipgrid" style="--cols:${bl.cols};--ratio:${bl.ratio}"></div>${cap}</figure>`;
     case 'book':
       return `<div class="blk-book${wide}" data-blk="book" data-k="${k}"></div>`;
+    case 'web':
+      return `<figure class="blk blk-web"><a href="${esc(bl.url)}" target="_blank" rel="noopener"><img src="${A(bl.src)}" alt="${esc(bl.cap || w.title)}" loading="lazy"></a>${cap}</figure>`;
     default:
       return `<figure class="blk"><img src="${A(bl.src)}" alt="${alt}" loading="lazy">${cap}</figure>`;
   }
