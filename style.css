@@ -194,6 +194,9 @@ img { display: block; max-width: 100%; height: auto; }
 .song-ear { grid-column: 4; position: relative; }
 .ear-row { position: absolute; left: calc(302 * var(--p)); top: calc(-2 * var(--p)); width: calc(125.7 * var(--p)); height: auto; overflow: visible; opacity: 0; }
 .song.is-playing .ear-row { opacity: 1; }
+/* 비활성 노래: data.js에서 "off": true 인 곡. 흐리게 보이고 재생되지 않는다 */
+.song.is-off { opacity: .2; }
+.song.is-off .song-go { color: inherit; cursor: default; }
 .song-go { grid-column: 5; justify-self: end; display: flex; flex-direction: column; align-items: flex-end; }
 .song-go .en { line-height: calc(30 * var(--p)); margin-top: calc(24.1 * var(--p)); }   /* 기준선 = 들어보기 끝 + 50 */
 
