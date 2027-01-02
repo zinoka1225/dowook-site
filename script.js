@@ -146,14 +146,14 @@ function renderList(m) {
   } else if (m === 'singing') {
     const tpl = $('#ear-row-tpl').innerHTML;
     list.innerHTML = SITE.songs.map((s, i) => `
-      <article class="song${s.off ? ' is-off' : ''}">
+      <article class="song">
         <div class="song-head">
           ${edv(`songs.${i}.ko`, s.ko || s.title, 'h2', 'song-ko v v28')}
           <p class="song-artist">${ed(`songs.${i}.artist`, s.artist, 'span', 'ko t28')}${ed(`songs.${i}.artistEn`, s.artistEn || '', 'span', 'en t28')}</p>
         </div>
         <p class="song-en en t28">${ed(`songs.${i}.en`, s.en || s.title)}${s.with ? `<span class="with">with ${ed(`songs.${i}.with`, s.with)}</span>` : ''}</p>
         <div class="song-ear">${tpl}</div>
-        <button class="song-go" type="button"${s.off ? ' disabled' : ''} aria-pressed="false" aria-label="${esc(s.en || s.title)} 들어보기"><span class="v v28">${vt('들어보기')}</span><span class="en t30">Listen</span></button>
+        <button class="song-go" type="button" aria-pressed="false" aria-label="${esc(s.en || s.title)} 들어보기"><span class="v v28">${vt('들어보기')}</span><span class="en t30">Listen</span></button>
         <audio preload="none" src="assets/audio/${esc(s.file)}"></audio>
       </article>`).join('');
     list.querySelectorAll('.song').forEach((row) => {
